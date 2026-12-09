@@ -1,0 +1,29 @@
+{
+ "model": "ease_r",
+ "lam": 500.0,
+ "test": {
+  "n_users": 6035,
+  "k": 10,
+  "hr@k": 0.12460646230323115,
+  "ndcg@k": 0.06214179139002058,
+  "mrr@k": 0.04353697347483586
+ },
+ "valid": {
+  "n_users": 6035,
+  "k": 10,
+  "hr@k": 0.15062137531068764,
+  "ndcg@k": 0.07663743698931053,
+  "mrr@k": 0.05448080640706987
+ },
+ "meta": {
+  "n_users": 6040,
+  "n_items": 3706,
+  "n_ratings": 1000209,
+  "n_likes": 575281,
+  "n_train_interactions": 987913,
+  "n_eval_users": 6035,
+  "users_skipped_few_likes": 5,
+  "like_threshold": 4
+ },
+ "elapsed_s": 18.4
+}

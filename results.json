@@ -1,0 +1,62 @@
+{
+ "dataset": {
+  "name": "MovieLens-1M",
+  "n_ratings": 1000209,
+  "n_users": 6040,
+  "n_items": 3706,
+  "eval_users": 6035,
+  "like_threshold": 4,
+  "n_likes": 575281,
+  "protocol": "leave-one-out by timestamp: last like = test, second-to-last = valid; every other rating is a training interaction; full-catalogue ranking with training items masked"
+ },
+ "full_catalogue": {
+  "popularity": {
+   "hr@10": 0.04291632145816073,
+   "ndcg@10": 0.02075679552653986,
+   "mrr@10": 0.014185110663983922
+  },
+  "item_knn": {
+   "hr@10": 0.08301574150787075,
+   "ndcg@10": 0.043240518620236944,
+   "mrr@10": 0.031098157572888283
+  },
+  "bpr_mf": {
+   "hr@10": 0.1024026512013256,
+   "ndcg@10": 0.049061729895167806,
+   "mrr@10": 0.03307334201286141
+  },
+  "ease_r": {
+   "hr@10": 0.12460646230323115,
+   "ndcg@10": 0.06214179139002058,
+   "mrr@10": 0.04353697347483586
+  }
+ },
+ "sampled_1_plus_99": {
+  "popularity": {
+   "hr@10": 0.5033968516984259,
+   "ndcg@10": 0.2795978020797452,
+   "mrr@10": 0.21144527294485868
+  },
+  "item_knn": {
+   "hr@10": 0.5703396851698426,
+   "ndcg@10": 0.34156010933552566,
+   "mrr@10": 0.27133151852290155
+  },
+  "bpr_mf": {
+   "hr@10": 0.7274233637116818,
+   "ndcg@10": 0.4492713802222322,
+   "mrr@10": 0.3630248813140269
+  },
+  "ease_r": {
+   "hr@10": 0.7423363711681856,
+   "ndcg@10": 0.47801197193693823,
+   "mrr@10": 0.39522481292986633
+  }
+ },
+ "notes": {
+  "bpr_mf": "80 epochs, dim 64, lr 2e-3, best epoch 60 by validation HR@10",
+  "ease_r": "closed form, lambda 500 chosen on the validation split, 12s single-core CPU",
+  "item_knn": "cosine similarity on the binary user-item matrix",
+  "popularity": "number of training interactions per movie"
+ }
+}
