@@ -4,7 +4,7 @@ Top-10 movie recommendation on MovieLens-1M: a closed-form linear autoencoder (E
 against a neural matrix factorisation, an item-kNN baseline and "just show the most
 popular movies".
 
-The short version: the closed-form model wins, and it trains in about 12 seconds on one
+The short version: the closed-form model wins, and it fits in under 4 seconds on one
 CPU core with no epochs, no GPU and no tuning loop.
 
 ![demo](demo.png)
@@ -22,7 +22,7 @@ CPU core with no epochs, no GPU and no tuning loop.
 | **EASE^R, closed form** | **0.1246** | **0.0621** | **0.0435** | **0.742** |
 
 EASE^R is 2.9x the popularity baseline on HR@10 and 3.0x on NDCG@10. The 80-epoch neural
-matrix factorisation scores lower than it on both metrics while costing about 20x the
+matrix factorisation scores lower than it on both metrics while costing about 40x the
 training time.
 
 The last column is the protocol used in the neural collaborative filtering paper (one
